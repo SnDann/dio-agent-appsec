@@ -57,8 +57,36 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Conduz uma análise defensiva, avalia impacto, probabilidade e severidade e orienta a correção | "Revise este trecho de código e me ajude a entender o risco e como validar a correção." |
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
+
+## 🔐 Especialização: análise de vulnerabilidades
+
+Esta evolução transforma o DIO Agent em um mentor de AppSec: em vez de saltar direto para uma resposta, ele primeiro entende o ativo, o ambiente, a exposição e a autorização. Depois, separa evidências de hipóteses, explica o impacto sobre confidencialidade, integridade e disponibilidade, estima probabilidade e deriva uma severidade usando uma matriz qualitativa. O objetivo é ensinar a corrigir a causa raiz e validar a correção com segurança.
+
+### Arquivos da especialização
+
+- `skills/vulnerability-analysis/SKILL.md`: processo, limites defensivos e formato consistente de análise.
+- `agent/knowledge/security-basics.md`: conceitos, tríade CIA, boas práticas e matriz de risco.
+- `agent/persona.md`: comportamento do mentor ao tratar de segurança.
+- `AGENTS.md`: registro da nova base de conhecimento e da skill para o agente.
+
+### Como experimentar no Hermes
+
+Instale o Hermes seguindo a [documentação oficial](https://hermes-agent.nousresearch.com/docs), clone este repositório e abra um terminal na pasta que contém o `AGENTS.md`. Inicie o harness ali:
+
+```powershell
+hermes
+```
+
+Uma melhoria escolhida é exigir contexto e autorização antes de sugerir comandos ou testes ativos. Para experimentar, use somente código próprio em um laboratório local e peça, por exemplo:
+
+> Estou estudando SQL Injection em um app local meu. Antes de analisar ou sugerir qualquer teste, pergunte o que ainda precisa saber sobre o escopo. Depois, explique o impacto, a probabilidade, a severidade e como eu poderia validar uma correção parametrizada.
+
+Em outro cenário, como um servidor Ubuntu exposto à internet, o agente deve primeiro esclarecer ambiente, autorização, escopo e restrições, sem iniciar por comandos. Não use testes contra sistemas de terceiros. O mapeamento MITRE ATT&CK é contextual e não substitui a classificação da fraqueza por CWE.
+
+O formato padronizado também facilita incorporar a revisão ao fluxo DevSecOps: revisar alterações antes da produção, registrar risco residual e confirmar os testes de regressão. A matriz é uma heurística didática, não uma pontuação CVSS nem uma certificação de segurança.
 
 ---
 
