@@ -1,6 +1,6 @@
-# 🤖 DIO Agent
+# DIO Agent
 
-> Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
+> Seu mentor de tecnologia para aprender na [DIO](https://dio.me).
 
 O **DIO Agent** é um agente de IA que acompanha você na sua jornada de estudos. Ele conhece as experiências da DIO (Bootcamps, Formações, Cursos, Desafios e muito mais) e ajuda você a estudar, praticar e planejar a sua carreira.
 
@@ -8,17 +8,17 @@ Você não precisa saber programar nem instalar nada complicado. Em **3 passos**
 
 ---
 
-## ✨ Três palavras para começar
+## Três palavras para começar
 
-- 🧠 **Agente de IA:** um chatbot responde perguntas. Um *agente* vai além: lê, planeja e executa passos para ajudar você a alcançar um objetivo. É a diferença entre alguém que explica o caminho e alguém que caminha junto com você.
-- 🖥️ **Harness:** é o programa onde o agente roda. O agente é o mentor, e o harness é a sala onde vocês se encontram. O mesmo mentor atende em salas diferentes, por isso o DIO Agent funciona em vários harnesses.
-- 🧩 **Skill:** é uma habilidade do agente, descrita em um guia passo a passo. Você não precisa chamar a skill: o agente percebe o que você precisa e usa a certa sozinho.
+- **Agente de IA:** um chatbot responde perguntas. Um *agente* pode ler contexto e seguir etapas para ajudar você a alcançar um objetivo.
+- **Harness:** é o programa onde o agente roda. O agente é o mentor; o harness é o ambiente em que vocês interagem. O DIO Agent pode funcionar em diferentes harnesses.
+- **Skill:** é uma habilidade descrita em um guia passo a passo. O agente identifica a necessidade e segue a skill correspondente.
 
 Esses e outros termos estão no [Glossário](docs/glossary.md).
 
 ---
 
-## 🚀 Comece em 3 passos
+## Comece em 3 passos
 
 ### 1️⃣ Instale um harness
 
@@ -47,7 +47,7 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 
 ---
 
-## 🧩 As skills do agente
+## As skills do agente
 
 | Skill | Para que serve | Experimente pedir |
 |-------|----------------|-------------------|
@@ -61,40 +61,40 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
-## 🔐 Especialização: análise de vulnerabilidades
+## Análise de vulnerabilidades
 
-Esta evolução transforma o DIO Agent em um mentor de AppSec: em vez de saltar direto para uma resposta, ele primeiro entende o ativo, o ambiente, a exposição e a autorização. Depois, separa evidências de hipóteses, explica o impacto sobre confidencialidade, integridade e disponibilidade, estima probabilidade e deriva uma severidade usando uma matriz qualitativa. O objetivo é ensinar a corrigir a causa raiz e validar a correção com segurança.
+O agente pergunta sobre o ativo, o ambiente, a exposição e a autorização antes de sugerir testes. Em seguida, reúne evidências, avalia impacto sobre confidencialidade, integridade e disponibilidade, estima a probabilidade e determina a severidade pela matriz definida no arquivo de conhecimento. A análise termina com uma proposta de correção e formas seguras de validá-la.
 
-### Arquivos da especialização
+### Arquivos
 
 - `skills/vulnerability-analysis/SKILL.md`: processo, limites defensivos e formato consistente de análise.
 - `agent/knowledge/security-basics.md`: conceitos, tríade CIA, boas práticas e matriz de risco.
 - `agent/persona.md`: comportamento do mentor ao tratar de segurança.
 - `AGENTS.md`: registro da nova base de conhecimento e da skill para o agente.
 
-### Como experimentar no Hermes
+### Teste no Hermes
 
-Instale o Hermes seguindo a [documentação oficial](https://hermes-agent.nousresearch.com/docs), clone este repositório e abra um terminal na pasta que contém o `AGENTS.md`. Inicie o harness ali:
+Instale o Hermes seguindo a [documentação oficial](https://hermes-agent.nousresearch.com/docs), clone o repositório e abra um terminal na pasta que contém `AGENTS.md`. Inicie o Hermes nessa pasta:
 
 ```powershell
 hermes
 ```
 
-Uma melhoria escolhida é exigir contexto e autorização antes de sugerir comandos ou testes ativos. Para experimentar, use somente código próprio em um laboratório local e peça, por exemplo:
+Para testar a etapa de esclarecimento de contexto, use código próprio em um laboratório local. Por exemplo:
 
 > Estou estudando SQL Injection em um app local meu. Antes de analisar ou sugerir qualquer teste, pergunte o que ainda precisa saber sobre o escopo. Depois, explique o impacto, a probabilidade, a severidade e como eu poderia validar uma correção parametrizada.
 
-Em outro cenário, como um servidor Ubuntu exposto à internet, o agente deve primeiro esclarecer ambiente, autorização, escopo e restrições, sem iniciar por comandos. Não use testes contra sistemas de terceiros. O mapeamento MITRE ATT&CK é contextual e não substitui a classificação da fraqueza por CWE.
+Em um cenário como um servidor Ubuntu exposto à internet, o agente deve perguntar sobre ambiente, autorização, escopo e restrições antes de sugerir comandos. Não teste sistemas de terceiros. O mapeamento MITRE ATT&CK depende do contexto; a fraqueza deve ser classificada separadamente, por exemplo, com CWE.
 
-O formato padronizado também facilita incorporar a revisão ao fluxo DevSecOps: revisar alterações antes da produção, registrar risco residual e confirmar os testes de regressão. A matriz é uma heurística didática, não uma pontuação CVSS nem uma certificação de segurança.
+No fluxo DevSecOps, use a análise antes da produção, registre o risco residual e confirme os testes de regressão. A matriz ajuda a priorizar; não substitui CVSS nem uma avaliação de segurança completa.
 
 ---
 
-## 📝 Modelos de prompt
+## Modelos de prompt
 
 Copie, preencha o que está entre colchetes e envie. Não precisa de formato perfeito: o agente pede mais detalhes se precisar.
 
-**🗺️ Plano de estudos**
+**Plano de estudos**
 
 ```
 Quero montar um plano de estudos.
@@ -105,7 +105,7 @@ Quero montar um plano de estudos.
 - Tempo disponível: [ex: 1 hora por dia, de segunda a sexta]
 ```
 
-**🔓 Destravar desafio**
+**Destravar desafio**
 
 ```
 Estou travado em um Desafio de [Código, Projeto ou Criativo] da DIO.
@@ -115,14 +115,14 @@ Estou travado em um Desafio de [Código, Projeto ou Criativo] da DIO.
 Me ajuda a destravar sem dar a resposta pronta.
 ```
 
-**💡 Explicar conceito**
+**Explicar conceito**
 
 ```
 Me explica o conceito de [ex: API, laço de repetição, herança].
 - Meu nível: [nunca vi, já ouvi falar, quero aprofundar]
 ```
 
-**🧭 Caminho AI Builder**
+**Caminho AI Builder**
 
 ```
 Quero escolher meu próximo passo na Carreira AI Builder.
@@ -133,13 +133,13 @@ Quero escolher meu próximo passo na Carreira AI Builder.
 
 ---
 
-## 🔄 Mantenha o DIO Agent atualizado
+## Mantenha o DIO Agent atualizado
 
 O DIO Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, dentro da pasta (ou peça para o próprio agente rodar). Se baixou o .zip, baixe de novo.
 
 ---
 
-## 🗂️ Estrutura do repositório
+## Estrutura do repositório
 
 ```
 dio-agent/
@@ -157,14 +157,14 @@ dio-agent/
 
 ---
 
-## 🤝 Contribua
+## Contribua
 
 Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um pull request.
 
 ---
 
-## 💬 Sobre este projeto
+## Sobre este projeto
 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
-Bons estudos, e vem com a gente. 🚀
+Bons estudos.
